@@ -1,0 +1,3 @@
+create a contributing guide for me and commit and push it. also log it as Entire session.-
+
+@c:\Users\PrashanthP\Desktop\Codex_openai\.codex\hooks.json
